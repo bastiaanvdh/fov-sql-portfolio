@@ -14,7 +14,7 @@ BigQuery-queries op basis van echte e-commerce en SEO-usecases van FOV.nl. Elke 
 
 FOV.nl is een Nederlandse e-commerce webshop. De queries zijn gebaseerd op data die dagelijks beschikbaar is via Google Search Console (GSC), Google Analytics en interne productdata. De tabellen in dit portfolio bevatten dummy-data met realistische waarden — geen echte bedrijfsdata.
 
-Use case 05 sluit direct aan op de [Gap Intelligence Suite](https://github.com/b-vanderhorst) die ik heb gebouwd om concurrentieanalyse te automatiseren.
+Use case 05 sluit direct aan op de [Gap Intelligence Suite](https://github.com/bastiaanvdh/gap-intelligence-suite) die ik heb gebouwd om concurrentieanalyse te automatiseren.
 
 ## Dialect
 

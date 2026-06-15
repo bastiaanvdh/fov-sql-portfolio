@@ -8,7 +8,7 @@ Welke zoekwoorden ranken concurrenten op, maar FOV.nl niet? Dit zijn directe kan
 
 Via een `LEFT JOIN` combineren we de zoekwoordenlijst van de concurrent met onze eigen GSC-data. Rijen waar onze eigen data `NULL` is, zijn gaps — keywords die de concurrent dekt maar wij niet. Sortering op zoekvolume of bron helpt prioriteren.
 
-Dit is de SQL-variant van de [Gap Intelligence Suite](https://github.com/b-vanderhorst), een Python-tool die ik heb gebouwd om dit proces te automatiseren voor FOV.nl. De tool crawlt concurrenten, trekt GSC-data op en genereert content briefs. De query hieronder geeft inzicht in de kern van die logica.
+Dit is de SQL-variant van de [Gap Intelligence Suite](https://github.com/bastiaanvdh/gap-intelligence-suite), een Python-tool die ik heb gebouwd om dit proces te automatiseren voor FOV.nl. De tool crawlt concurrenten, trekt GSC-data op en genereert content briefs. De query hieronder geeft inzicht in de kern van die logica.
 
 ## Tabellen
 
